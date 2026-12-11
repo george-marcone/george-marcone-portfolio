@@ -147,6 +147,9 @@ main { overflow: hidden; background: radial-gradient(circle at 84% 9%, rgba(124,
 .timeline time { color: #8190af; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 .company { color: #8ea0ff !important; font-size: 12px !important; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 9px; }
 .timeline h3 { font-size: 25px; margin: 0 0 14px; }.timeline p { color: var(--muted); line-height: 1.7; max-width: 700px; font-size: 15px; }
+.experience-highlights { list-style: none; padding: 0; margin: 18px 0 0; max-width: 700px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.experience-highlights li { margin: 8px 0; padding-left: 22px; position: relative; }
+.experience-highlights li::before { content: "✓"; position: absolute; left: 0; color: #8b5cf6; }
 
 .skills { background: #070b1a; }
 .skill-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }

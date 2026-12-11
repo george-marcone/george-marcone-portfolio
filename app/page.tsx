@@ -21,48 +21,72 @@ const strengths = [
   },
 ];
 
-const experiences = [
+type Experience = {
+  period: string;
+  company: string;
+  role: string;
+  text: string;
+  highlights?: string[];
+  tags: string[];
+};
+
+const experiences: Experience[] = [
   {
     period: "set. 2026 — atual",
     company: "i4Pro • Projeto CMI (Prudential)",
     role: "Especialista em Sistemas | Full Stack .NET & React | DevOps",
-    text: "Atuação full stack no projeto CMI (Comissão de Intermediação) da Prudential, plataforma corporativa de gestão, envio e aprovação de notas fiscais de comissões de corretores. Desenvolvimento de APIs REST em .NET com regras de negócio complexas e fluxos de aprovação hierárquica, rejeição e estorno; evolução de interfaces em React; integração com Keycloak, OAuth2 e Identity Brokering para perfis, permissões e controle de acesso por corretora; integrações com Middleware e sistemas ERP; scripts SQL Server e migrações automatizadas; ambientes containerizados com Docker, Portainer, Traefik, RabbitMQ, Harbor, Keycloak e Hangfire; correções de UAT, gestão de releases, branches, Pull Requests e automação de deploys.",
-    tags: ["C#", "ASP.NET Core", "React", "SQL Server", "Keycloak", "OAuth2", "RabbitMQ", "Hangfire", "Docker", "Traefik", "CI/CD"],
+    text: "Alocado no projeto CMI (Comissão de Intermediação) da Prudential, plataforma corporativa de gestão, envio e aprovação de notas fiscais de comissões de corretores. Atuação full stack no desenvolvimento, evolução e sustentação da solução, abrangendo arquitetura de aplicações, integrações, segurança, regras de negócio e infraestrutura.",
+    highlights: [
+      "Backend .NET/C#: APIs REST, regras de negócio complexas e fluxos de aprovação hierárquica, rejeição e estorno de notas fiscais",
+      "Frontend React: evolução de interfaces, melhorias funcionais, correções e integração com as APIs",
+      "Segurança: Keycloak, OAuth2 e Identity Brokering, com perfis, permissões e controle de acesso por corretora",
+      "Integrações corporativas entre aplicações web, APIs .NET, Middleware e sistemas ERP",
+      "SQL Server: scripts, migrações automatizadas, validações e manutenção de estruturas de dados",
+      "Ambientes containerizados com Docker, Portainer, Traefik, RabbitMQ, Harbor, Keycloak e Hangfire",
+      "Correções de UAT, tratamento de exceções, gestão de releases, branches, Pull Requests e automação de deploys",
+    ],
+    tags: ["C#", "ASP.NET Core", "React", "JavaScript", "SQL Server", "Keycloak", "OAuth2", "RabbitMQ", "Hangfire", "Docker", "Portainer", "Traefik", "Harbor", "CI/CD"],
   },
   {
-    period: "2026 — atual",
+    period: "fev. 2026 — atual",
     company: "GM Tech Solutions",
     role: "Founder & Lead Software Engineer",
-    text: "Concepção, lançamento e evolução contínua do HemoDinks em produção: SaaS multiclínica com arquitetura full stack, autenticação e isolamento de dados, gestão de infraestrutura Azure e custos, CI/CD com Blue/Green, observabilidade e orquestração de agentes Codex e Claude Code orientada a riscos.",
-    tags: [".NET", "React / Next.js", "Azure", "Multi-tenant", "AI-assisted Engineering"],
+    text: "Arquitetura, desenvolvimento, implantação e evolução contínua do HemoDinks, SaaS multiclínica em produção para gestão administrativa e controladoria de cirurgias: autenticação com MFA e isolamento de dados por clínica, LGPD, administração e custos da Azure, CI/CD com Blue/Green, segurança automatizada no pipeline, observabilidade com New Relic e orquestração de agentes Codex e Claude Code orientada a riscos.",
+    tags: [".NET 10", "React", "Azure", "Multi-tenant", "LGPD", "New Relic", "Playwright", "AI-assisted Engineering"],
   },
   {
-    period: "2022 — 2026",
+    period: "ago. 2022 — jan. 2026",
     company: "CAST • Sebrae-SP",
     role: "Senior Software Engineer & Technical Lead",
-    text: "Liderança técnica de cinco profissionais e modernização de plataformas corporativas utilizadas por milhares de pessoas, com atuação em Node.js, TypeScript, Vue.js, PHP/Laravel, integrações e cloud.",
-    tags: ["Node.js", "TypeScript", "Vue.js", "Laravel", "GCP"],
+    text: "Liderança técnica de uma equipe de cinco profissionais em projetos estratégicos para o Sebrae-SP, com decisões arquiteturais, code reviews, mentoria e padrões de desenvolvimento. Modernização de plataformas utilizadas por milhares de pessoas, da definição da arquitetura à sustentação em produção.",
+    highlights: [
+      "Mapa de Oportunidades V2: modernização com dados do IBGE (Censo), JWT, geolocalização, PDFs e automação de e-mails",
+      "Feira do Empreendedor 2025: backend Node.js com antifraude, SMS, e-mail, reCAPTCHA e migração de dados",
+      "SIP — Sistema de Inclusão Positiva: arquitetura com DDD e APIs REST, backend, frontend e testes automatizados",
+      "Agenda de Cursos, Gerador de QR Code e Calculadora de Preços para o Empreendedor",
+    ],
+    tags: ["Node.js", "TypeScript", "Vue.js", "React", ".NET", "PHP / Laravel", "GCP", "Azure", "DDD"],
   },
   {
     period: "2021 — 2022",
     company: "Pulsati • Digital Republic • Indra",
     role: "Tech Lead & Senior Software Engineer",
-    text: "Sistemas hospitalares, educação e pagamentos: sustentação crítica, APIs, microsserviços, CI/CD, alta disponibilidade e evolução arquitetural.",
-    tags: ["C#", ".NET", "SQL Server", "AWS"],
+    text: "Liderança técnica de oito profissionais na sustentação de sistemas hospitalares críticos e do Prontuário Eletrônico do Paciente (Pulsati); backend sênior em pagamentos integrados ao iFood e em comunicação institucional para a Fundação Bradesco (Digital Republic); desenvolvimento full stack com CQRS, microsserviços e JWT para sistemas da UFRPE (Indra).",
+    tags: ["C#", ".NET", "SQL Server", "PostgreSQL", "Vue.js", "Redis", "Java / Oracle", "CQRS", "Azure", "AWS"],
   },
   {
     period: "2011 — 2021",
     company: "MV Sistemas",
     role: "Software Developer, Systems Analyst & Tech Lead",
-    text: "Quase uma década evoluindo plataformas hospitalares no Brasil e no exterior, com foco em estabilidade, performance, modernização, integração de sistemas e sustentação de ambientes críticos.",
-    tags: ["Healthcare", "Oracle", "AWS", "AngularJS"],
+    text: "Quase uma década evoluindo plataformas hospitalares no Brasil e no exterior, com liderança técnica, migração de Flex para HTML5 e AngularJS, otimização de performance, automação de migração de dados para onboarding de clientes e sustentação de ambientes críticos On-Premises e AWS.",
+    tags: ["C#", ".NET", "Healthcare", "Oracle / PL-SQL", "AWS", "AngularJS"],
   },
   {
     period: "2008 — 2011",
     company: "Procenge • ITEP",
     role: "Software Developer",
-    text: "Início da carreira construindo sistemas governamentais e soluções web para automatização de processos operacionais.",
-    tags: ["VB.NET", "PHP", "MySQL", "Oracle"],
+    text: "Início da carreira construindo sistemas governamentais de missão crítica e soluções web para automatização de processos operacionais.",
+    tags: ["VB.NET", "PHP", "MySQL", "Oracle", "SQL Server"],
   },
 ];
 
@@ -75,7 +99,7 @@ const skillGroups = [
   {
     index: "02",
     title: "Frontend",
-    items: ["React", "Next.js", "Vue.js", "Nuxt", "AngularJS", "HTML5", "CSS"],
+    items: ["React", "Next.js", "Vue.js", "Nuxt", "AngularJS", "PWA / Web Push", "HTML5", "CSS"],
   },
   {
     index: "03",
@@ -95,7 +119,7 @@ const skillGroups = [
   {
     index: "06",
     title: "Observabilidade, Segurança & Qualidade",
-    items: ["OpenTelemetry", "New Relic", "Grafana", "Logs e monitoramento de erros", "JWT", "Keycloak", "OAuth2 / Identity Brokering", "Controle de acesso por perfil e organização", "Gestão de sessões e contexto de clínica", "Rate Limiting", "Auditoria", "Idempotência", "LGPD e tratamento de dados sensíveis", "Testes automatizados", "Playwright"],
+    items: ["OpenTelemetry", "New Relic", "Grafana", "Logs e monitoramento de erros", "SLOs e alertas", "JWT", "MFA / TOTP", "Keycloak", "OAuth2 / Identity Brokering", "Controle de acesso por perfil e organização", "Gestão de sessões e contexto de clínica", "Rate Limiting", "Auditoria", "Idempotência", "LGPD e tratamento de dados sensíveis", "OWASP ZAP", "Dependabot / auditoria de dependências", "Testes automatizados", "Playwright"],
   },
 ];
 
@@ -277,30 +301,31 @@ export default function Home() {
           <div className="project-copy">
             <p className="project-index">01 / PRODUTO SAAS</p>
             <h3>HemoDinks</h3>
-            <p className="project-summary">Plataforma SaaS multiclínica em produção para gestão e controladoria de cirurgias, com faturamento, relatórios analíticos, observabilidade, segurança, tutoriais guiados e isolamento seguro dos dados de cada clínica.</p>
+            <p className="project-summary">Plataforma SaaS multiclínica em produção para gestão e controladoria de cirurgias, com faturamento, agenda, relatórios analíticos, auditoria, observabilidade, segurança e isolamento dos dados de cada clínica — instalável como aplicativo e otimizada para celular.</p>
             <ul>
               <li>SaaS multiclínica em produção com onboarding de clínicas, planos, módulos, equipes e configuração por tenant</li>
-              <li>Login unificado com API .NET 10, autenticação por JWT, sessões e cookies de segurança, perfis de acesso, seleção de clínica conforme autorização e troca controlada de contexto multiclínica</li>
-              <li>Segurança e isolamento automático de dados nas consultas, gravações e relacionamentos entre entidades</li>
-              <li>LGPD aplicada ao tratamento de dados sensíveis, com controles de acesso, rastreabilidade e auditoria</li>
-              <li>Sistema de controladoria e gestão de faturamento, incluindo itens, glosas, recursos, recebimentos e contas a receber</li>
-              <li>Tela de gráficos e indicadores do faturamento para acompanhamento gerencial e análise operacional</li>
-              <li>Tela de relatórios com filtros combinados, indicadores e emissão/exportação em PDF e XLSX</li>
-              <li>Tela de monitoramento de logs e erros para suporte à observabilidade e diagnóstico da aplicação</li>
-              <li>Tutoriais guiados e narrados das principais funcionalidades, com automação de testes e gravações via Playwright</li>
-              <li>Pesquisa inteligente com Full-Text Search em pacientes, catálogos e dados assistenciais</li>
-              <li>Proteções no backend com validação de sessão, revogação de credenciais, rate limiting, auditoria, idempotência e políticas de autorização; evolução de segurança guiada por backlog e testes</li>
-              <li>Gestão de Azure Container Apps, Functions, Azure SQL, Blob Storage e Service Bus, com análise de consumo, dimensionamento de recursos e decisões de arquitetura voltadas a custo operacional, disponibilidade e performance</li>
-              <li>Automação operacional com Azure Automation, Runbooks e agendamentos de início e parada da API conforme janelas de utilização, considerando o impacto sobre disponibilidade e custos</li>
-              <li>Blue/Green Deployment com revisões e distribuição de tráfego no Azure Container Apps, publicação controlada e estratégia de rollback; migrations gerenciadas separadamente do ciclo de deploy da aplicação</li>
-              <li>Gestão do ciclo de vida de imagens Docker no GitHub Container Registry (GHCR), com versionamento, retenção e limpeza segura de artefatos antigos</li>
-              <li>GitHub Projects com boards de backlog, andamento, revisão e entrega, acompanhamento por gráfico burn-up, issues, pull requests e workflows de GitHub Actions</li>
-              <li>Agentes inteligentes Codex e Claude Code com AGENTS.md, CLAUDE.md e configuração de agentes especializados para análise, delegação e execução proporcional à complexidade, aos riscos e às dependências</li>
-              <li>Melhoria contínua de um produto em produção, com pesquisa técnica, testes automatizados, engenharia orientada a baixo custo, alta performance, segurança e proteção de dados alinhada à LGPD</li>
-              <li>Observabilidade com New Relic, OpenTelemetry e Grafana</li>
+              <li>Login unificado com API .NET 10, JWT, sessões e cookies de segurança, perfis de acesso, troca controlada de contexto multiclínica e verificação em duas etapas (MFA TOTP com QR Code) para perfis administrativos</li>
+              <li>Isolamento automático de dados por clínica nas consultas, gravações e arquivos, com blobs privados segregados por clínica</li>
+              <li>LGPD aplicada: CPF protegido em repouso e removido dos logs, rotação de chaves, aviso de privacidade versionado e trilha de auditoria de acesso e alteração de dados de pacientes com retenção de 5 anos</li>
+              <li>Exclusões lógicas (inativação e cancelamento com motivo) em pacientes, atendimentos e arquivos, preservando histórico e rastreabilidade</li>
+              <li>Controladoria e faturamento com itens, glosas, recursos, repasses, recebimentos e indicadores de gestão da clínica</li>
+              <li>Painel inicial com indicadores de cirurgias, gráfico mensal, bloco “Hoje”, pendências, previsão e alertas meteorológicos do INMET e notícias locais e de saúde</li>
+              <li>Agenda vinculada ao paciente, contagem diária de solicitações de cirurgia, feriados do mês e notificações Web Push nos dispositivos, sem dados sensíveis no aviso</li>
+              <li>PWA instalável, layouts mobile compactos em todas as telas principais, busca rápida (Ctrl+K), filtros salvos e captura de foto pela câmera para anexos</li>
+              <li>Relatórios com filtros combinados e exportação em PDF e XLSX; pesquisa inteligente com Full-Text Search em pacientes e catálogos</li>
+              <li>Proteções no backend com validação de sessão, revogação de credenciais, rate limiting, idempotência, validação de tamanho dos campos e políticas de autorização</li>
+              <li>Segurança no pipeline: varredura OWASP ZAP contra API descartável, Dependabot e gate de npm audit, correção contínua de CVEs do .NET e da imagem Docker</li>
+              <li>Banco com identidade de runtime de privilégio mínimo separada da identidade de migrations, verificação de integridade de restore e runbooks de recuperação e de rotação de chaves</li>
+              <li>Azure Container Apps, Functions, Azure SQL, Blob Storage e Service Bus, com análise de consumo, dimensionamento e decisões de arquitetura voltadas a custo, disponibilidade e performance</li>
+              <li>Automação com Azure Automation e Runbooks para início e parada da API conforme janelas de uso</li>
+              <li>Blue/Green Deployment com revisões e distribuição de tráfego, rollback e migrations desacopladas do deploy; ciclo de vida de imagens no GHCR</li>
+              <li>Observabilidade com New Relic: APM, SLOs, alertas e dashboards versionados no repositório, separação de cold start da API e do SQL serverless e captura sanitizada de erros do frontend</li>
+              <li>Testes unitários, de integração e E2E com Playwright, incluindo detecção de conteúdo cortado e rolagem horizontal; tutoriais guiados e narrados gravados com Playwright</li>
+              <li>GitHub Projects com backlog, boards, burn-up, issues, Pull Requests e GitHub Actions</li>
+              <li>Agentes Codex e Claude Code com AGENTS.md, CLAUDE.md e agentes especializados para análise, delegação e execução proporcional à complexidade, aos riscos e às dependências</li>
             </ul>
             <div className="tag-list">
-              {[".NET 10", "React", "Azure SQL", "Multi-tenant", "LGPD", "Full-Text Search", "Service Bus", "CQRS", "Clean Architecture", "Blue/Green", "GHCR", "Azure Automation", "GitHub Projects", "Codex Agents", "Claude Code", "Docker"].map((tag) => <span key={tag}>{tag}</span>)}
+              {[".NET 10", "React", "Azure SQL", "Multi-tenant", "MFA", "LGPD", "PWA", "Web Push", "Full-Text Search", "Service Bus", "CQRS", "Clean Architecture", "Blue/Green", "OWASP ZAP", "New Relic", "Playwright", "GHCR", "Azure Automation", "Codex Agents", "Claude Code", "Docker"].map((tag) => <span key={tag}>{tag}</span>)}
             </div>
             <div className="project-actions">
               <a
@@ -332,7 +357,7 @@ export default function Home() {
             <div className="architecture-bottom">
               <span>Container Apps</span><span>Azure SQL</span><span>Blob Storage</span>
               <span>Functions</span><span>Service Bus</span><span>Full-Text Search</span>
-              <span>Auth & Auditoria</span><span>Blue/Green</span><span>Automations</span>
+              <span>Auth, MFA & Auditoria</span><span>Blue/Green</span><span>New Relic</span>
             </div>
           </div>
         </article>
@@ -393,6 +418,11 @@ export default function Home() {
                 <p className="company">{experience.company}</p>
                 <h3>{experience.role}</h3>
                 <p>{experience.text}</p>
+                {experience.highlights && (
+                  <ul className="experience-highlights">
+                    {experience.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+                  </ul>
+                )}
                 <div className="tag-list">{experience.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
               </div>
             </article>
