@@ -115,3 +115,30 @@ main, .site-header, footer { position: relative; z-index: 1; }
 .codex-feature{background:#080f23}.codex-feature-card{border:1px solid rgba(134,119,228,.45);border-radius:22px;padding:42px;background:linear-gradient(135deg,rgba(17,39,80,.75),rgba(31,22,61,.7));max-width:900px}.codex-feature-card h3{font-size:clamp(28px,3vw,42px);margin:15px 0}.codex-feature-card p:not(.project-index){color:#b9c7e1;line-height:1.7;max-width:640px;margin-bottom:28px}@media(max-width:700px){.codex-feature-card{padding:27px}}
 
 .article-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.article-grid .codex-feature-card{max-width:none;display:flex;flex-direction:column}.article-grid .codex-feature-card .button{margin-top:auto;align-self:flex-start}@media(max-width:900px){.article-grid{grid-template-columns:1fr}}
+
+/* Dez/2026: idioma, números, grupos do HemoDinks, links e publicações */
+.lang-switch { margin-right: 14px; font-size: 13px; font-weight: 700; letter-spacing: .08em; color: #c7d2fe; border: 1px solid rgba(120,139,204,.4); border-radius: 10px; padding: 11px 12px; }
+.lang-switch:hover { color: #fff; border-color: rgba(167,139,250,.8); }
+.project-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 30px 0 8px; }
+.project-stats div { border: 1px solid rgba(123,142,205,.28); border-radius: 14px; padding: 14px 14px 12px; background: rgba(12,25,53,.45); display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; }
+.project-stats dd { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -.02em; color: transparent; background: linear-gradient(120deg,#4c96ff,#a34aff); background-clip: text; -webkit-background-clip: text; }
+.project-stats dt { color: var(--muted); font-size: 12px; line-height: 1.4; }
+.project-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 28px; margin: 22px 0 0; }
+.project-groups h4 { margin: 18px 0 0; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: #a5b4fc; }
+.project-groups ul { margin: 10px 0 0 !important; }
+.project-groups li { margin: 9px 0 !important; font-size: 14px; line-height: 1.55; }
+.publication-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.education-grid { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.social-links { list-style: none; display: flex; gap: 26px; padding: 0; margin: 34px 0 0; position: relative; }
+.social-links a, .footer-links a { color: #c7d2fe; font-size: 14px; }
+.social-links a:hover, .footer-links a:hover { color: #fff; }
+.footer-links { display: flex; gap: 20px; }
+@media (max-width: 1100px) {
+  .project-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .publication-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .project-groups, .publication-grid { grid-template-columns: 1fr; }
+  .lang-switch { margin-right: 8px; padding: 9px 10px; }
+  .social-links { flex-wrap: wrap; justify-content: center; gap: 18px; }
+}
