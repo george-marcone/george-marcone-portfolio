@@ -338,11 +338,11 @@ export default function Home() {
               </a>
               <a
                 className="button button-secondary"
-                href="mailto:gmtechsolutios@outlook.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20do%20HemoDinks"
+                href="mailto:gmtechsolutions@outlook.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20do%20HemoDinks"
               >
                 Solicitar demonstração <Arrow />
               </a>
-              <small>Apresentação comercial do produto • Demonstração sob agendamento: gmtechsolutios@outlook.com.br</small>
+              <small>Apresentação comercial do produto • Demonstração sob agendamento: gmtechsolutions@outlook.com.br</small>
             </div>
           </div>
           <div className="architecture-visual" aria-label="Arquitetura resumida do HemoDinks">
