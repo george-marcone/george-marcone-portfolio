@@ -269,7 +269,7 @@ export const content: Record<Lang, Content> = {
     principles: ["Clean Architecture", "SOLID", "DDD", "CQRS", "Multi-tenancy", "Observabilidade", "Testes automatizados", "Segurança", "LGPD", "CI/CD", "Blue/Green Deployment", "IA aplicada à engenharia"],
     educationHeading: { eyebrow: "Formação", title: ["Aprendizado ", "contínuo."] },
     education: [
-      { period: "Graduação", title: "Bacharelado em Ciência da Computação", school: "UNIFG — Universidade dos Guararapes" },
+      { period: "Conclusão: dez. 2016", title: "Bacharelado em Ciência da Computação", school: "UNIFG — Universidade dos Guararapes" },
       { period: "2024", title: "Pós-graduação em Inteligência Artificial", school: "Uniminas EAD" },
       { period: "2024", title: "Pós-graduação em Cloud Computing", school: "Uniminas EAD" },
       { period: "2024", title: "Pós-graduação em Desenvolvimento Web", school: "Uniminas EAD" },
@@ -472,7 +472,7 @@ export const content: Record<Lang, Content> = {
     principles: ["Clean Architecture", "SOLID", "DDD", "CQRS", "Multi-tenancy", "Observability", "Automated testing", "Security", "LGPD", "CI/CD", "Blue/Green Deployment", "AI-assisted engineering"],
     educationHeading: { eyebrow: "Education", title: ["Continuous ", "learning."] },
     education: [
-      { period: "Bachelor's degree", title: "B.Sc. in Computer Science", school: "UNIFG — Universidade dos Guararapes" },
+      { period: "Completed Dec 2016", title: "B.Sc. in Computer Science", school: "UNIFG — Universidade dos Guararapes" },
       { period: "2024", title: "Postgraduate degree in Artificial Intelligence", school: "Uniminas EAD" },
       { period: "2024", title: "Postgraduate degree in Cloud Computing", school: "Uniminas EAD" },
       { period: "2024", title: "Postgraduate degree in Web Development", school: "Uniminas EAD" },
