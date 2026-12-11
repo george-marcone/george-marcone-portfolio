@@ -72,7 +72,7 @@ main { overflow: hidden; background: radial-gradient(circle at 84% 9%, rgba(124,
 .feature-card::before { content: ""; position: absolute; width: 180px; height: 180px; border-radius: 50%; background: rgba(74,56,210,.13); filter: blur(35px); right: -70px; bottom: -90px; }
 .feature-icon { width: 54px; height: 54px; border-radius: 14px; background: linear-gradient(150deg, #1d4ed8, #281353); border: 1px solid rgba(133,154,255,.35); display: grid; place-items: center; font-weight: 850; color: #72a7ff; }
 .feature-icon.drop { background: linear-gradient(145deg, #3955c6, #33174f); color: #ff78ac; font-size: 24px; }
-.card-kicker { position: absolute; top: 29px; right: 25px; color: #7888b2 !important; font-size: 10px !important; letter-spacing: .1em; text-transform: uppercase; }
+.card-kicker { position: absolute; top: 29px; right: 25px; color: #7888b2 !important; font-size: 12px !important; letter-spacing: .1em; text-transform: uppercase; }
 .feature-card h3 { margin: 18px 0 6px; font-size: 25px; letter-spacing: -.025em; }
 .feature-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .mini-product { height: 112px; border: 1px solid rgba(119,140,211,.18); border-radius: 12px; margin-top: 22px; padding: 18px; background: rgba(4,12,31,.35); position: relative; }
@@ -114,7 +114,7 @@ main { overflow: hidden; background: radial-gradient(circle at 84% 9%, rgba(124,
 .projects { background: radial-gradient(circle at 5% 25%, rgba(37,99,235,.1), transparent 26%), #070b1a; }
 .project-spotlight { display: grid; grid-template-columns: 1.05fr .95fr; border: 1px solid rgba(123,142,205,.35); border-radius: 24px; overflow: hidden; background: rgba(10,23,51,.58); }
 .project-copy { padding: 58px; }
-.project-index { color: #8797d8 !important; font-size: 11px !important; letter-spacing: .12em; }
+.project-index { color: #8797d8 !important; font-size: 12px !important; letter-spacing: .12em; }
 .project-copy h3 { font-size: 50px; letter-spacing: -.045em; margin: 20px 0 16px; }
 .project-summary { font-size: 19px; color: #d8deed; line-height: 1.6; }
 .project-copy ul { list-style: none; padding: 0; margin: 30px 0; color: var(--muted); }
@@ -122,9 +122,9 @@ main { overflow: hidden; background: radial-gradient(circle at 84% 9%, rgba(124,
 .project-copy li::before { content: "✓"; position: absolute; left: 0; color: #8b5cf6; }
 .project-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
 .project-actions .button { min-height: 48px; padding: 0 20px; }
-.project-actions small { flex-basis: 100%; color: var(--dim); font-size: 11px; letter-spacing: .07em; text-transform: uppercase; }
+.project-actions small { flex-basis: 100%; color: var(--dim); font-size: 12px; letter-spacing: .07em; text-transform: uppercase; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-.tag-list span { padding: 7px 10px; font-size: 11px; }
+.tag-list span { padding: 7px 10px; font-size: 12px; }
 .architecture-visual { min-height: 590px; padding: 48px; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; border-left: 1px solid rgba(123,142,205,.25); background: radial-gradient(circle at center, rgba(86,62,214,.18), transparent 48%), linear-gradient(145deg, rgba(18,42,89,.4), rgba(9,18,43,.15)); }
 .architecture-top, .architecture-bottom { display: flex; align-items: center; gap: 12px; }
 .architecture-bottom { flex-wrap: wrap; justify-content: center; max-width: 460px; }
@@ -156,7 +156,7 @@ main { overflow: hidden; background: radial-gradient(circle at 84% 9%, rgba(124,
 .skill-grid article { border: 1px solid rgba(110,130,190,.27); background: linear-gradient(145deg,rgba(17,35,72,.6),rgba(8,17,39,.72)); border-radius: 18px; padding: 32px; }
 .skill-grid article:nth-child(5) { grid-column: 1 / -1; }
 .skill-grid article:nth-child(5) ul { display: grid; grid-template-columns: repeat(3,1fr); column-gap: 28px; }
-.skill-index { color: #7f91c9; font-size: 11px; }.skill-grid h3 { font-size: 20px; margin: 30px 0 22px; }
+.skill-index { color: #7f91c9; font-size: 12px; }.skill-grid h3 { font-size: 20px; margin: 30px 0 22px; }
 .skill-grid ul { list-style: none; padding: 0; margin: 0; }.skill-grid li { padding: 10px 0; color: var(--muted); border-bottom: 1px solid rgba(100,117,173,.14); font-size: 14px; }.skill-grid li:last-child { border: 0; }
 .principles { margin-top: 70px; display: grid; grid-template-columns: .5fr 1.5fr; align-items: center; gap: 40px; border-top: 1px solid var(--line); padding-top: 35px; }
 .principles > p { color: var(--muted); font-size: 14px; }.principles div { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
