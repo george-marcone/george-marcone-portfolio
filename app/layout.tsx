@@ -5,7 +5,7 @@ import "./portfolio-enhancements.css";
 import "./gm-watermark.css";
 
 const siteUrl = "https://george-portifolio.gestao-saude.tec.br";
-const siteTitle = "George Marcone | Senior Software Engineer, Tech Lead & Software Architect";
+const siteTitle = "George Marcone | Líder técnico | Especialista em Sistemas da empresa i4Pro";
 const siteDescription =
   "Portfólio de George Marcone: mais de 15 anos em engenharia de software, arquitetura, liderança técnica, .NET, React, Azure, DevOps e IA aplicada, incluindo o SaaS HemoDinks.";
 
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     description: siteDescription,
     firstName: "George",
     lastName: "Marcone",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "George Marcone — Senior Software Engineer & Software Architect" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "George Marcone — Líder técnico | Especialista em Sistemas da empresa i4Pro" }],
   },
   twitter: {
     card: "summary_large_image",
