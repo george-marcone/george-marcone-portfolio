@@ -129,7 +129,7 @@ const personJsonLd = {
   name: "George Marcone",
   url: "https://george-portifolio.gestao-saude.tec.br/",
   image: "https://george-portifolio.gestao-saude.tec.br/og-image.png",
-  jobTitle: "Senior Software Engineer, Tech Lead & Software Architect",
+  jobTitle: "Líder técnico | Especialista em Sistemas da empresa i4Pro",
   description:
     "Engenheiro de software, líder técnico e arquiteto com mais de 15 anos de experiência em sistemas corporativos, SaaS, cloud, DevOps e IA aplicada.",
   address: { "@type": "PostalAddress", addressLocality: "Recife", addressRegion: "PE", addressCountry: "BR" },
@@ -214,7 +214,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow"><span /> Arquitetura • Desenvolvimento • Nuvem</p>
           <h1>George <span>Marcone</span></h1>
-          <h2>Senior Software Engineer, Tech Lead & Software Architect</h2>
+          <h2>Líder técnico | Especialista em Sistemas da empresa i4Pro</h2>
           <p className="hero-description">
             Mais de 15 anos construindo sistemas críticos, produtos digitais, plataformas SaaS e arquiteturas escaláveis.
           </p>
@@ -265,10 +265,10 @@ export default function Home() {
         </div>
         <div className="about-copy">
           <p className="lead">
-            Sou Senior Software Engineer, Tech Lead e Software Architect, com mais de 15 anos de experiência em desenvolvimento, arquitetura, modernização e sustentação de sistemas corporativos nos setores de saúde, educação, governo e serviços digitais.
+            Sou Líder técnico e Especialista em Sistemas na i4Pro, com mais de 15 anos de experiência em desenvolvimento, arquitetura, modernização e sustentação de sistemas corporativos nos setores de saúde, educação, governo e serviços digitais.
           </p>
           <p>
-            Minha atuação combina liderança técnica, desenvolvimento full stack, arquitetura de software, cloud computing, DevOps, segurança e visão de negócio. Trabalho com .NET, C#, Node.js, TypeScript, React, Vue.js, SQL Server e Azure, aplicando Clean Architecture, SOLID, DDD, CQRS e boas práticas de engenharia. Atualmente sou Especialista em Sistemas na i4Pro, no projeto CMI da Prudential, e, pela GM Tech Solutions, desenvolvo e evoluo o HemoDinks, plataforma SaaS multiclínica já em produção.
+            Minha atuação combina liderança técnica, desenvolvimento full stack, arquitetura de software, cloud computing, DevOps, segurança e visão de negócio. Trabalho com .NET, C#, Node.js, TypeScript, React, Vue.js, SQL Server e Azure, aplicando Clean Architecture, SOLID, DDD, CQRS e boas práticas de engenharia. Na i4Pro, atuo no projeto CMI da Prudential e, pela GM Tech Solutions, desenvolvo e evoluo o HemoDinks, plataforma SaaS multiclínica já em produção.
           </p>
           <p>
             Atuo da descoberta à produção: transformo problemas complexos em soluções seguras, sustentáveis e preparadas para crescer. Minha trajetória combina profundidade técnica, proximidade com o código, arquitetura de software, gestão de recursos em nuvem e capacidade de orientar pessoas e decisões.
@@ -330,21 +330,19 @@ export default function Home() {
             <div className="project-actions">
               <a
                 className="button button-primary"
-                href="https://hemodinks-homologacao.gestao-saude.tec.br/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Acessar demonstração <Arrow />
-              </a>
-              <a
-                className="button button-secondary"
                 href="https://portfolio-hemodinks.gestao-saude.tec.br/"
                 target="_blank"
                 rel="noreferrer"
               >
                 Ver portfólio do produto <Arrow />
               </a>
-              <small>Demonstração em homologação • Apresentação comercial do produto</small>
+              <a
+                className="button button-secondary"
+                href="mailto:gmtechsolutios@outlook.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20do%20HemoDinks"
+              >
+                Solicitar demonstração <Arrow />
+              </a>
+              <small>Apresentação comercial do produto • Demonstração sob agendamento: gmtechsolutios@outlook.com.br</small>
             </div>
           </div>
           <div className="architecture-visual" aria-label="Arquitetura resumida do HemoDinks">

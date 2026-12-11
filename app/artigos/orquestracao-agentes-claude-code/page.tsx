@@ -63,7 +63,7 @@ export default function ArtigoClaudeCode() {
           <p className="codex-kicker">ARTIGO TÉCNICO · ENGENHARIA DE SOFTWARE · 09 NOV 2026</p>
           <h1>Orquestração de agentes com <span>Claude Code</span></h1>
           <p className="codex-subtitle">Memória de projeto, subagentes especializados, hooks e permissões: como transformar um assistente de código em um fluxo de engenharia previsível.</p>
-          <p className="codex-byline">George Marcone · Senior Software Engineer, Tech Lead & Software Architect</p>
+          <p className="codex-byline">George Marcone · Líder técnico | Especialista em Sistemas</p>
           <div className="codex-tags"><span>Claude Code</span><span>CLAUDE.md</span><span>Subagentes</span><span>Hooks</span><span>HemoDinks</span></div>
         </header>
         <section className="codex-intro">

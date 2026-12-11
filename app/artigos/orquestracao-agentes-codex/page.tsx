@@ -63,7 +63,7 @@ export default function ArtigoCodex() {
           <p className="codex-kicker">ARTIGO TÉCNICO · ENGENHARIA DE SOFTWARE · 11 OUT 2026</p>
           <h1>Orquestração inteligente de <span>agentes Codex</span></h1>
           <p className="codex-subtitle">Da geração de código à engenharia assistida por IA, com regras persistentes, agentes especializados e responsabilidade técnica.</p>
-          <p className="codex-byline">George Marcone · Senior Software Engineer & Software Architect</p>
+          <p className="codex-byline">George Marcone · Líder técnico | Especialista em Sistemas</p>
           <div className="codex-tags"><span>AGENTS.md</span><span>Codex</span><span>Clean Architecture</span><span>DevOps</span><span>HemoDinks</span></div>
         </header>
         <section className="codex-intro">
