@@ -1,0 +1,5 @@
+.case-numbers strong { display: block; font-size: 34px; letter-spacing: -.02em; color: transparent; background: linear-gradient(120deg,#4c96ff,#a34aff); background-clip: text; -webkit-background-clip: text; }
+.case-numbers p { margin-top: 8px; }
+.case-list { list-style: none; padding: 0; margin: 22px 0 0; }
+.case-list li { position: relative; padding-left: 26px; margin: 12px 0; color: #c9d3ea; line-height: 1.6; }
+.case-list li::before { content: "✓"; position: absolute; left: 0; color: #8b5cf6; }

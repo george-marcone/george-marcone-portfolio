@@ -15,7 +15,9 @@ export const metadata: Metadata = {
   description: siteDescription,
   keywords: [
     "George Marcone",
-    "Senior Software Engineer",
+    "George Marcone Morais dos Santos",
+    "Líder técnico",
+    "Especialista em Sistemas",
     "Tech Lead",
     "Software Architect",
     ".NET",
@@ -30,10 +32,11 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "George Marcone", url: siteUrl }],
   creator: "George Marcone",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { "pt-BR": "/", en: "/en", "x-default": "/" } },
   openGraph: {
     type: "profile",
     locale: "pt_BR",
+    alternateLocale: ["en_US"],
     url: "/",
     siteName: "George Marcone",
     title: siteTitle,
