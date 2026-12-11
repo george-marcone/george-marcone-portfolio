@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "./json-ld";
 import { content, links, siteUrl, type Lang } from "./content";
+import { MobileMenu } from "./mobile-menu";
 
 const technologies = [".NET / C#", "React / Next.js", "Node.js", "TypeScript", "SQL Server", "Azure", "DevOps", "IA aplicada"];
 const technologiesEn = [".NET / C#", "React / Next.js", "Node.js", "TypeScript", "SQL Server", "Azure", "DevOps", "Applied AI"];
@@ -78,6 +79,19 @@ export function HomeView({ lang }: { lang: Lang }) {
           {c.nav.switchLabel}
         </Link>
         <a className="contact-pill" href="#contato">{c.nav.contact} <Arrow /></a>
+        <MobileMenu
+          openLabel={lang === "pt" ? "Abrir menu" : "Open menu"}
+          closeLabel={lang === "pt" ? "Fechar menu" : "Close menu"}
+          items={[
+            { href: "#sobre", label: c.nav.about },
+            { href: "#experiencia", label: c.nav.experience },
+            { href: "#projetos", label: c.nav.projects },
+            { href: "#artigos", label: c.nav.articles },
+            { href: "#competencias", label: c.nav.skills },
+            { href: "#contato", label: c.nav.contact },
+            { href: cv, label: c.nav.cv, external: true },
+          ]}
+        />
       </header>
 
       <section className="hero" id="inicio">
