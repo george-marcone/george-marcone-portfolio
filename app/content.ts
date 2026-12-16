@@ -107,7 +107,7 @@ export const content: Record<Lang, Content> = {
       title: ["Engenharia com visão de ", "produto e negócio."],
       paragraphs: [
         "Sou Líder técnico e Especialista em Sistemas na i4Pro, com mais de 15 anos de experiência em desenvolvimento, arquitetura, modernização e sustentação de sistemas corporativos nos setores de saúde, educação, governo e serviços digitais.",
-        "Minha atuação combina liderança técnica, desenvolvimento full stack, arquitetura de software, cloud computing, DevOps, segurança e visão de negócio. Trabalho com .NET, C#, Node.js, TypeScript, React, Vue.js, SQL Server e Azure, aplicando Clean Architecture, SOLID, DDD, CQRS e boas práticas de engenharia. Na i4Pro, atuo no projeto CMI da Prudential e, pela GM Tech Solutions, desenvolvo e evoluo o HemoDinks, plataforma SaaS multiclínica já em produção.",
+        "Minha atuação combina liderança técnica, desenvolvimento full stack, arquitetura de software, cloud computing, DevOps, segurança e visão de negócio. Trabalho com .NET, C#, Node.js, TypeScript, React, Vue.js, SQL Server e Azure, aplicando Clean Architecture, SOLID, DDD, CQRS e boas práticas de engenharia. Na i4Pro, atuo em uma plataforma corporativa de gestão de comissões para o mercado de seguros e, pela GM Tech Solutions, desenvolvo e evoluo o HemoDinks, plataforma SaaS multiclínica já em produção.",
         "Atuo da descoberta à produção: transformo problemas complexos em soluções seguras, sustentáveis e preparadas para crescer, com proximidade do código, gestão de recursos em nuvem e capacidade de orientar pessoas e decisões.",
         "Aplico inteligência artificial de forma pragmática em especificação, arquitetura, implementação, testes e documentação, com ChatGPT, Codex, Claude Code e GitHub Copilot, agentes especializados configurados por AGENTS.md e CLAUDE.md e revisão humana em todas as entregas.",
       ],
@@ -121,9 +121,9 @@ export const content: Record<Lang, Content> = {
     experiences: [
       {
         period: "set. 2026 — atual",
-        company: "i4Pro • Projeto CMI (Prudential)",
-        role: "Especialista em Sistemas | Full Stack .NET & React | DevOps",
-        text: "Alocado no projeto CMI (Comissão de Intermediação) da Prudential, plataforma corporativa de gestão, envio e aprovação de notas fiscais de comissões de corretores. Atuação full stack no desenvolvimento, evolução e sustentação da solução, abrangendo arquitetura de aplicações, integrações, segurança, regras de negócio e infraestrutura.",
+        company: "i4Pro • Projeto CMI",
+        role: "Líder Técnico | Especialista em Sistemas | .NET & React",
+        text: "Alocado no projeto CMI (Comissão de Intermediação) de uma seguradora, plataforma corporativa de gestão, envio e aprovação de notas fiscais de comissões de corretores. Atuação full stack no desenvolvimento, evolução e sustentação da solução, abrangendo arquitetura de aplicações, integrações, segurança, regras de negócio e infraestrutura.",
         highlights: [
           "Backend .NET/C#: APIs REST, regras de negócio complexas e fluxos de aprovação hierárquica, rejeição e estorno de notas fiscais",
           "Frontend React: evolução de interfaces, melhorias funcionais, correções e integração com as APIs",
@@ -310,7 +310,7 @@ export const content: Record<Lang, Content> = {
       title: ["Engineering with a ", "product and business mindset."],
       paragraphs: [
         "I am a Technical Lead and Systems Specialist at i4Pro, with 15+ years of experience developing, architecting, modernizing and maintaining enterprise systems in healthcare, education, government and digital services.",
-        "My work combines technical leadership, full stack development, software architecture, cloud computing, DevOps, security and business vision. I work with .NET, C#, Node.js, TypeScript, React, Vue.js, SQL Server and Azure, applying Clean Architecture, SOLID, DDD, CQRS and sound engineering practices. At i4Pro I work on Prudential's CMI project, and through GM Tech Solutions I build and evolve HemoDinks, a multi-clinic SaaS platform already in production.",
+        "My work combines technical leadership, full stack development, software architecture, cloud computing, DevOps, security and business vision. I work with .NET, C#, Node.js, TypeScript, React, Vue.js, SQL Server and Azure, applying Clean Architecture, SOLID, DDD, CQRS and sound engineering practices. At i4Pro I work on an enterprise commission management platform for the insurance market, and through GM Tech Solutions I build and evolve HemoDinks, a multi-clinic SaaS platform already in production.",
         "I work from discovery to production, turning complex problems into secure, sustainable solutions ready to grow, staying close to the code, managing cloud resources and guiding people and decisions.",
         "I apply AI pragmatically to specification, architecture, implementation, testing and documentation, using ChatGPT, Codex, Claude Code and GitHub Copilot, specialized agents configured through AGENTS.md and CLAUDE.md, and human review on every delivery.",
       ],
@@ -324,9 +324,9 @@ export const content: Record<Lang, Content> = {
     experiences: [
       {
         period: "Sep 2026 — present",
-        company: "i4Pro • CMI project (Prudential)",
-        role: "Systems Specialist | Full Stack .NET & React | DevOps",
-        text: "Assigned to Prudential's CMI (Intermediation Commission) project, an enterprise platform for managing, submitting and approving brokers' commission invoices. Full stack work on development, evolution and support, covering application architecture, integrations, security, business rules and infrastructure.",
+        company: "i4Pro • CMI project",
+        role: "Technical Lead | Systems Specialist | .NET & React",
+        text: "Assigned to the CMI (Intermediation Commission) project of an insurance company, an enterprise platform for managing, submitting and approving brokers' commission invoices. Full stack work on development, evolution and support, covering application architecture, integrations, security, business rules and infrastructure.",
         highlights: [
           ".NET/C# backend: REST APIs, complex business rules and hierarchical approval, rejection and reversal workflows",
           "React frontend: interface evolution, functional improvements, fixes and API integration",
